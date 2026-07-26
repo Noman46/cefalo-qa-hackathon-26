@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,650&display=swap');
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+
+  --color-ink: #183142;
+  --color-ink-muted: #5b6f7d;
+  --color-surface: #ffffff;
+  --color-surface-soft: #eef4f2;
+  --color-bg-top: #dcebe6;
+  --color-bg-bottom: #f7f4ef;
+  --color-border: #cfdcd6;
+  --color-accent: #0f6e6a;
+  --color-accent-strong: #0b5552;
+  --color-accent-soft: #d8efeb;
+  --color-danger: #9b2c2c;
+  --color-danger-soft: #fdecec;
+  --color-active: #104e4a;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --shadow-soft: 0 10px 30px rgba(24, 49, 66, 0.08);
+  --sidebar-width: 280px;
+  --details-width: 280px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background:
+    radial-gradient(circle at top left, rgba(15, 110, 106, 0.12), transparent 34%),
+    linear-gradient(160deg, var(--color-bg-top), var(--color-bg-bottom));
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
